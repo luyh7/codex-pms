@@ -1,0 +1,17 @@
+{
+  "name": "hotel-pms",
+  "version": "0.0.0",
+  "private": true,
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "dev": "pnpm -r dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "test:e2e": "pnpm --filter @hotel-pms/e2e test",
+    "verify": "bash scripts/verify/verify-all.sh",
+    "db:migrate": "pnpm --filter @hotel-pms/database db:migrate",
+    "db:seed": "pnpm --filter @hotel-pms/database db:seed"
+  }
+}
